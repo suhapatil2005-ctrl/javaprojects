@@ -59,7 +59,7 @@ class ATMbank{
 
 
 public class ProjectBank {
-    public static void main(String []args){
+    public static void main(String[] args) {
 
         Scanner s = new Scanner(System.in);
 
@@ -76,13 +76,11 @@ public class ProjectBank {
         int accountHolder = s.nextInt();//takes input for account selection
 
         //if else to refer back the userinput to the object
-        if(accountHolder == 1){
+        if (accountHolder == 1) {
             selectedAccount = p1;
-        }
-        else if(accountHolder == 2){
+        } else if (accountHolder == 2) {
             selectedAccount = p2;
-        }
-        else {
+        } else {
             System.out.println("enter options which are only  available above.");
             return;
         }
@@ -93,14 +91,14 @@ public class ProjectBank {
 
         int choice = 1;
         //for continution of actions so the user can perform easily
-        while(choice != 0){
+        while (choice != 0) {
             System.out.println();
             System.out.println("1.check balance.");
             System.out.println("2.deposit an amount.");
             System.out.println("3.withdraw an amount.");
             System.out.println("0.exit. ");
             choice = s.nextInt();
-            switch(choice) {
+            switch (choice) {
                 case 0:
                     break;
 
@@ -130,5 +128,4 @@ public class ProjectBank {
         }
         s.close();
     }
-
 }
